@@ -244,7 +244,7 @@ Automotive security · CAN bus · OBD-II · ECU fuzzing
 <div align="center">
 
 <a href="https://github.com/bad-antics">
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=bad-antics&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&bg_color=0a0a0f&title_color=7c5cfc&icon_color=22d3ee&text_color=e8e8f0&ring_color=7c5cfc" />
+<img height="170" src="./profile/stats.svg" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/bad-antics">
