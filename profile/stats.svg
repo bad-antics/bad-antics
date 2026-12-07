@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">bad-antics&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 2064, Total Commits  : 3882, Total PRs: 407, Total Issues: 1127, Contributed to (last year): 231</desc>
+        <desc id="descId">Total Stars Earned: 2065, Total Commits  : 3882, Total PRs: 407, Total Issues: 1130, Contributed to (last year): 231</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 5.4977079850527515;
+        stroke-dashoffset: 5.496771128163795;
       }
     }
   
